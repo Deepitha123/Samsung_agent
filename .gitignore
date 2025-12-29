@@ -1,0 +1,27 @@
+# Python virtual environments
+myenv/
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Models
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+# AI outputs & databases
+research_results_*.json
+content_calendar_*.json
+db/
+*.sqlite3
